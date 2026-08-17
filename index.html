@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقعي التفاعلي</title>
+    <link rel="stylesheet" href="داود.css">
+</head>
+<body>
+    <!-- الحاوية الأساسية للموبايل -->
+    <main class="mobile-app">
+        
+        <header class="app-header">
+            <h1>نشاط القبطي(داود)</h1>
+        </header>
+
+        <!-- قسم الفيديو -->
+         <!-- قسم الفيديو -->
+        <section class="card">
+            <!-- خلينا الحاوية دي متجاوبة عشان الفيديو يصغر ويكبر مع الموبايل -->
+            <div class="video-container" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+                
+                <!-- ده كود اليوتيوب بتاعك بعد ما ظبطنا مقاساته للموبايل -->
+                <iframe 
+                    src="https://www.youtube.com/embed/V-7KjSTUos8?si=GDTSRH826WYcuxoy"
+                    title="YouTube video player" 
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 15px;"
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+        <!-- قسم المعلومات 1 -->
+        <section class="card info-section">
+            <h2>معلومات سريعة </h2>
+            <p>اسم عبري معناه "محبوب" وهو ابن يسى Jesse وثاني ملوك بني إسرائيل.  ويُطلق عليه أيضًا: "داود النبي مرنم إسرائيل الحلو"</p>
+        </section>
+
+        <!-- قسم المعلومات 2 -->
+        <section class="card info-section">
+            <h2> قصة داود</h2>
+            <p>نشأ داود في بيت لحم كأصغر أبناء يسى، وعمل براعي غنم شجاع وموسيقي موهوب حتى مسحه صموئيل النبي.
+
+دخل خدمة شاول لتهدئته بالقيثار، واكتسب شهرة فائقة بعد قتله جليات الفلسطيني بالمقلاع والحجارة.
+
+عانى من غيرة شاول الشديدة فعاش طريداً، لكنه أظهر إيماناً ونبلاً بعفوه عن حياة شاول مرتين.
+
+مَلَك على سبط يهوذا في حبرون لسبع سنوات ونصف، ثم توّج ملكاً على كل إسرائيل واتخذ أورشليم عاصمة.
+
+نظّم العبادة ونقل تابوت العهد إلى العاصمة، ووسّع حدود المملكة لأقصى امتداد لها عبر التاريخ.
+
+سقط في خطيئته مع أوريا الحثي لكنه قدم توبة عميقة صادقة أنشأ خلالها العديد من المزامير.
+
+توفي بعمر 71 عاماً بعد حكم دام 40 سنة، مخلفاً إرثاً روحياً وموسيقياً عظيماً وكان حلقة في نسب المسيح.</p>
+        </section>
+
+        <!-- قسم الأسئلة (الكويز) -->
+        <section class="card quiz-section">
+            <h2>اختبر معلوماتك</h2>
+            <form id="quiz-form">
+                
+                <!-- السؤال الأول -->
+                <div class="question-block">
+                    <p class="question-title">1. السؤال الأول:من هو النبي الذي مسحه الرب ملكاً على إسرائيل وهو صغير؟</p>
+                    <label><input type="radio" name="q1" value="a">صموئيل</label>
+                    <label><input type="radio" name="q1" value="b"> ناثان</label>
+                    <label><input type="radio" name="q1" value="c"> إيليا</label>
+                </div>
+
+                <!-- السؤال الثاني -->
+                <div class="question-block">
+                    <p class="question-title">2. السؤال الثاني: ما هي الأدوات التي استخدمها داود للانتصار على جليات ؟</p>
+                    <label><input type="radio" name="q2" value="a">السيف والرمح</label>
+                    <label><input type="radio" name="q2" value="b"> المقلاع والحجارة</label>
+                    <label><input type="radio" name="q2" value="c"> القوس والسهم</label>
+                </div>
+
+                <!-- السؤال الثالث -->
+                <div class="question-block">
+                    <p class="question-title">3. السؤال الثالث:في أي مدينة وُلد داود ونشأ فيها كراعي غنم؟</p>
+                    <label><input type="radio" name="q3" value="a"> أورشليم</label>
+                    <label><input type="radio" name="q3" value="b"> بيت لحم</label>
+                    <label><input type="radio" name="q3" value="c"> الخليل</label>
+                </div>
+
+                <button type="submit" class="submit-btn">تأكيد الإجابات</button>
+            </form>
+            
+            <!-- هنا ستظهر النتيجة (برافو أو حاول تاني) -->
+            <div id="quiz-result" class="result-box"></div>
+        </section>
+
+    </main>
+
+    <script src="داود.js"></script>
+</body>
+</html>
